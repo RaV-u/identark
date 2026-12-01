@@ -9,6 +9,7 @@ Integration guides for popular AI/ML frameworks:
 - [LlamaIndex](adapters/llamaindex.md) — `IdentArkLLM`
 - [CrewAI](adapters/crewai.md) — `IdentArkCrewAILLM`
 - [n8n](adapters/n8n.md) — Community node for workflow automation
+- [Mistral](adapters/mistral.md) — OpenAI-compatible API and EU regional inference
 
 ## Quick Links
 
