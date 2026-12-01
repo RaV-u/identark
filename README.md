@@ -169,10 +169,9 @@ gateway = DirectGateway(
 )
 ```
 
-Use the EU regional endpoint when supported inference requests must be processed in the EU.
-Mistral applies a 10% regional-inference surcharge. This does not make all account metadata
-or every feature's data handling regional; check Mistral's [regional inference documentation]
-(https://docs.mistral.ai/inference/regional-inference) before making a data-residency decision.
+Use the EU regional endpoint for supported inference requests processed in the EU. Mistral
+applies a 10% regional-inference surcharge. The endpoint does not make all account metadata or
+feature data regional. See the [Mistral regional inference documentation](https://docs.mistral.ai/inference/regional-inference).
 
 See [`docs/adapters/mistral.md`](docs/adapters/mistral.md) and `examples/mistral_eu.py` for
 the complete guide and runnable script.
