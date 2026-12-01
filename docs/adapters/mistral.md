@@ -287,4 +287,4 @@ OpenAI-compatible example.
 - [Mistral models](https://docs.mistral.ai/models)
 - [Mistral model lifecycle policy](https://docs.mistral.ai/inference/model-lifecycle)
 - [Mistral regional inference](https://docs.mistral.ai/inference/regional-inference)
-- [Mistral data storage](https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data)
+- [Mistral data storage](\n  https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data)
