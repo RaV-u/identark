@@ -31,7 +31,7 @@ async def main() -> None:
     )
 
     response = await gateway.invoke_llm(
-        new_messages=[Message(role=Role.USER, content="What is data sovereignty in the context of AI?")]
+        new_messages=[\n            Message(\n                role=Role.USER,\n                content="What is data sovereignty in the context of AI?",\n            ),\n        ]
     )
 
     print(response.message.content)
