@@ -262,8 +262,9 @@ centres. Regional inference costs 1.1 times the standard list price (a 10% surch
 Do not treat this as a guarantee that every kind of data is stored or processed only in the EU.
 Mistral notes that account configuration, API keys, billing, usage analytics, and other
 operational metadata may be handled outside the selected inference region. Transfers can also
-depend on the feature used. Read Mistral's [regional inference documentation](https://docs.mistral.ai/inference/regional-inference)
-before making a data-residency decision.
+depend on the feature used. See the
+[regional inference docs](https://docs.mistral.ai/inference/regional-inference) before making a
+data-residency decision.
 
 ## Native Mistral Python Client
 
