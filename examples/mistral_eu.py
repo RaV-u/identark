@@ -1,9 +1,9 @@
 """
-Mistral AI (EU) — DirectGateway with data processed inside the European Union.
+Mistral AI — DirectGateway using the EU regional inference endpoint.
 
-Mistral AI is a French company. All inference runs in EU data centres.
-Use this when your data governance, GDPR obligations, or UK/EU sovereignty
-requirements prohibit sending data to US-based cloud providers.
+Use the EU regional endpoint to process supported inference requests in EU data centres.
+This does not make all account metadata or every feature's data handling regional; see
+Mistral's regional inference documentation before making a data-residency decision.
 
 Run:
     export MISTRAL_API_KEY=...
@@ -23,7 +23,7 @@ async def main() -> None:
     # DirectGateway auto-detects "mistral" from the base_url.
     gateway = DirectGateway(
         llm_client=AsyncOpenAI(
-            base_url="https://api.mistral.ai/v1",
+            base_url="https://api.eu.mistral.ai/v1",
             api_key=os.environ["MISTRAL_API_KEY"],
         ),
         model="mistral-small-latest",
