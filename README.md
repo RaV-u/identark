@@ -154,7 +154,7 @@ gateway = DirectGateway(
 
 Install Ollama: `brew install ollama && ollama pull llama3.2 && ollama serve`
 
-### Use Mistral AI (EU data residency)
+### Use Mistral AI (EU regional inference)
 
 ```python
 from openai import AsyncOpenAI
@@ -162,19 +162,20 @@ from identark import DirectGateway
 
 gateway = DirectGateway(
     llm_client=AsyncOpenAI(
-        base_url="https://api.mistral.ai/v1",
+        base_url="https://api.eu.mistral.ai/v1",
         api_key="your-mistral-api-key",
     ),
-    model="mistral-small-latest",   # auto-detected as "mistral" provider
+    model="mistral-small-latest",
 )
 ```
 
-Mistral AI is a French company. All inference runs in EU data centres, subject to EU data
-protection law (GDPR). Use this when UK/EU data governance requirements prohibit sending
-inference traffic to US-based cloud providers.
+Use the EU regional endpoint when supported inference requests must be processed in the EU.
+Mistral applies a 10% regional-inference surcharge. This does not make all account metadata
+or every feature's data handling regional; check Mistral's [regional inference documentation]
+(https://docs.mistral.ai/inference/regional-inference) before making a data-residency decision.
 
-See `examples/` for complete runnable scripts.
-
+See [`docs/adapters/mistral.md`](docs/adapters/mistral.md) and `examples/mistral_eu.py` for
+the complete guide and runnable script.
 ---
 
 ## The AgentGateway Protocol
